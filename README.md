@@ -5,6 +5,6 @@ i'm [Thanh Nam Tran](https://www.thanhnam.dev/), Full-Stack Software Engineer fo
 <a href="https://www.linkedin.com/in/thanh-nam-tran/">
   <img align="left" alt="My linkedin" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://github.com/ttran293/ttran293/blob/05daba734c2c25b2880fb72e74cd64240a55a3ac/resume.pdf">
+<a href="https://github.com/ttran293/ttran293/blob/74dae08a20283e49ea575cb5d23a8d75054d5531/resume.pdf">
   <img align="left" alt="My Resume" src="https://img.shields.io/badge/Resume-0077B5?style=for-the-badge&logoColor=white" />
 </a>
